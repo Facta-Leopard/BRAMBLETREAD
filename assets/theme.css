@@ -1,0 +1,4 @@
+/* BRAMBLETREAD 색: 아이콘의 올리브 군복·전차, 흙길 카키, 포구 불빛 주황.
+   대비: #4d6a22 / 흰 바탕 6.2:1, 흰 글자 / #4d6a22 6.2:1, #a8c66a / #141618 9.5:1, #141a08 / #a8c66a 9.3:1 */
+:root{--accent:#4d6a22;--on-accent:#ffffff;--wash-1:#d9b36a;--wash-2:#f08a3c;--wash-3:#8fae4f}
+@media (prefers-color-scheme:dark){:root{--accent:#a8c66a;--on-accent:#141a08;--wash-1:#b08a45;--wash-2:#c8662a;--wash-3:#6f8f3a}}
